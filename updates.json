@@ -31,6 +31,11 @@
           "version": "1.4.2",
           "update_link": "https://github.com/tuvo-eklenti/guncellemeler/releases/download/v1.4.2/tuvo-1.4.2.xpi",
           "update_hash": "sha256:76a26b66b9172748c11100e6c14890dfb078320ed527daa40c799fa5c6a04032"
+        },
+        {
+          "version": "1.4.3",
+          "update_link": "https://github.com/tuvo-eklenti/guncellemeler/releases/download/v1.4.3/tuvo-1.4.3.xpi",
+          "update_hash": "sha256:bc7f3605c1889c6373edcfb6c184d70ff08c571658ee02bedb5358dc2b7e585d"
         }
       ]
     }
